@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfólio | Estudante</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <a class="logo" href="#inicio">Meu<span>Portfólio</span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">☰</button>
+  <nav id="nav">
+    <a href="#sobre">Sobre Mim</a><a href="#formacao">Formação</a><a href="#portfolio">Portfólio</a><a href="#contato">Contato</a>
+  </nav>
+</header>
+<main>
+<section class="hero" id="inicio">
+  <div class="hero-text"><p class="eyebrow">PORTFÓLIO ACADÊMICO</p><h1>Olá! Seja<br>bem-vindo(a).</h1>
+  <p>Este é meu espaço para apresentar um pouco sobre mim, minha formação e meus projetos.</p><a class="btn" href="#sobre">Conheça meu perfil</a></div>
+  <div class="hero-card"><div class="avatar">👩‍💻</div><p>Aprendendo, criando<br>e evoluindo.</p></div>
+</section>
+<section id="sobre" class="section"><p class="eyebrow">01 · SOBRE MIM</p><h2>Quem sou</h2><div class="content"><p>Sou uma estudante dedicada, curiosa e interessada em tecnologia e desenvolvimento web. Gosto de aprender coisas novas, buscar soluções criativas e transformar ideias em projetos.</p><p>Este site foi desenvolvido como atividade prática acadêmica para demonstrar conhecimentos básicos de HTML, CSS e JavaScript.</p></div></section>
+<section id="formacao" class="section tinted"><p class="eyebrow">02 · FORMAÇÃO</p><h2>Minha trajetória</h2><div class="timeline"><article><span class="tag">Em andamento · exemplo</span><h3>Curso Superior</h3><p>Instituição de ensino superior — formação acadêmica em andamento.</p></article><article><span class="tag">Conhecimentos</span><h3>Aprendizado contínuo</h3><p>HTML, CSS, JavaScript, informática, ferramentas digitais e comunicação.</p></article></div></section>
+<section id="portfolio" class="section"><p class="eyebrow">03 · PORTFÓLIO</p><h2>Projetos e atividades</h2><div class="cards"><article class="project"><div class="project-icon">🌐</div><h3>Site pessoal</h3><p>Criação de página web com navegação por seções e layout responsivo.</p><span class="tag">HTML · CSS</span></article><article class="project"><div class="project-icon">📝</div><h3>Organização digital</h3><p>Atividade demonstrativa de organização de informações e recursos digitais.</p><span class="tag">Tecnologia</span></article><article class="project"><div class="project-icon">💡</div><h3>Ideias e aprendizado</h3><p>Registro de estudos, novas habilidades e projetos em desenvolvimento.</p><span class="tag">Estudos</span></article></div></section>
+<section id="contato" class="section tinted"><p class="eyebrow">04 · CONTATO</p><h2>Vamos conversar?</h2><p class="content">Use o formulário demonstrativo abaixo para deixar uma mensagem.</p><form id="contactForm"><label>Nome<input required type="text" placeholder="Seu nome"></label><label>E-mail<input required type="email" placeholder="seu@email.com"></label><label>Mensagem<textarea required rows="5" placeholder="Escreva sua mensagem"></textarea></label><button class="btn" type="submit">Enviar mensagem</button><p id="formMsg" class="form-msg" role="status"></p></form></section>
+</main>
+<footer><p>Portfólio acadêmico demonstrativo · Projeto de atividade prática</p><a href="#inicio">Voltar ao topo ↑</a></footer>
+<script src="script.js"></script>
+</body></html>
